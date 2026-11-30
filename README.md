@@ -25,4 +25,4 @@ I build web applications across the stack with TypeScript, React, Node.js, NestJ
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/mi1sh) · [Telegram](https://t.me/m1ish) · [Email](mailto:mikhail.pelt@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/mi1sh) · [Email](mailto:mikhail.pelt@gmail.com)
